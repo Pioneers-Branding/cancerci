@@ -16,6 +16,12 @@ class Home extends CI_Controller {
 
     public function download() {
         if($_POST["submit"]){
+            // DPDP Act 2023: do not process the request without explicit consent.
+            if ($this->input->post('dpdp_consent') !== 'yes') {
+                $this->load->view('index', array('consent_error' => TRUE));
+                return;
+            }
+            unset($_POST['dpdp_consent']);
             unset($_POST["submit"]);
 
             $condition = array('register_name' => $_POST['register_name'], 'poster_id' => $_POST['poster_id']);
@@ -61,15 +67,22 @@ class Home extends CI_Controller {
     }
 
     public function get_ajax_name() {
-        $search_keyword = $_POST['search_keyword'];
-        $query = "SELECT register_name FROM `poster_certificate` WHERE `register_name` LIKE '%".$search_keyword."%' GROUP BY register_name;";
-        $users = $this->main_model->where_query($query);
+        // Parameterised query (fixes SQL injection) + output escaping (fixes XSS).
+        // Data minimisation: at least 3 characters and max 10 suggestions, so the
+        // full attendee list cannot be enumerated through this endpoint.
+        $search_keyword = trim((string) $this->input->post('search_keyword'));
+        if (strlen($search_keyword) < 3) {
+            return;
+        }
+        $query = "SELECT register_name FROM `poster_certificate` WHERE `register_name` LIKE ? ESCAPE '!' GROUP BY register_name LIMIT 10";
+        $users = $this->db->query($query, array('%'.$this->db->escape_like_str($search_keyword).'%'))->result();
 
         if(!empty($users)){
             echo '<ul id="country-list">';
-            foreach ($users as $key => $value) { 
-                echo '<li onClick="selectCountry(\''.$value->register_name.'\')">'.$value->register_name.'</li>';
-            } 
+            foreach ($users as $key => $value) {
+                $name = $value->register_name;
+                echo '<li onClick="selectCountry('.html_escape(json_encode($name)).')">'.html_escape($name).'</li>';
+            }
             echo '</ul>';
         }
     }

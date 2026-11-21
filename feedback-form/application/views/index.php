@@ -7,9 +7,9 @@
         <title>Feedback Form</title>
         <link rel="stylesheet" href="<?= base_url(); ?>assets/css/material-design-iconic-font.min.css">
         <link rel="stylesheet" href="<?= base_url(); ?>assets/css/style.css">
-        <link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
         <style>
-            @import url(http://fonts.googleapis.com/css?family=Roboto:500,100,300,700,400);
+            @import url(https://fonts.googleapis.com/css?family=Roboto:500,100,300,700,400);
             * {
                 margin: 0; padding: 0; font-family: roboto;
             }
@@ -24,9 +24,9 @@
     </head>
     <body>
         <div class="main">
-            <img src="http://miceideas.in/images/mi-logo.png" style=" background: rgba(255,255,255,0.8); width: 180px; position: fixed; bottom: 10px; right: 10px; padding: 10px; border-radius: 5px; box-shadow: 0px 0px 0px 5px rgba(255,255,255,0.2); ">
+            <img src="https://miceideas.in/images/mi-logo.png" style=" background: rgba(255,255,255,0.8); width: 180px; position: fixed; bottom: 10px; right: 10px; padding: 10px; border-radius: 5px; box-shadow: 0px 0px 0px 5px rgba(255,255,255,0.2); ">
             <div class="container">
-                <img src="http://cancerci.org/certificate-and-feedback/assets/images/header.png" class="img-responsive">
+                <img src="https://cancerci.org/certificate-and-feedback/assets/images/header.png" class="img-responsive">
                 <form method="POST" class="feedback-form" id="feedback-form" action="<?= base_url().'feedback'; ?>">
                     <h1>ACC & CCI 2020</h1>
                     <h3 style="margin-bottom: 0px">Feedback form</h3><hr>
@@ -163,11 +163,17 @@
                         <label class="form-label">Give your over all experience</label>
                         <textarea class="textarea" type="text" name="acc_que_10" id="que_10"></textarea>
                     </div>
+                    <?php $this->load->view('partials/consent_block', array(
+                        'notice_text' => 'We collect your name, your feedback and, only if you choose to give them, your city, mobile number and email address. We use this information only to record and review conference feedback and improve future conferences. Please do not include any health information about yourself or any patient.',
+                        'consent_purpose' => 'record and review my feedback and improve future conferences',
+                        'consent_error' => !empty($consent_error),
+                    )); ?>
                     <div class="form-submit">
                         <input type="submit" name="submit" id="submit" class="submit" value="Submit Your Feedback"/>
                     </div>
                 </form>
-                <img src="http://cancerci.org/certificate-and-feedback/assets/images/footer.png" alt="Page Header" class="img-responsive" style="top: 7px; position: relative; ">
+                <img src="https://cancerci.org/certificate-and-feedback/assets/images/footer.png" alt="Page Header" class="img-responsive" style="top: 7px; position: relative; ">
+                <?php $this->load->view('partials/compliance_footer'); ?>
             </div>
         </div>
         <style>
@@ -305,7 +311,7 @@
                     $.ajax({
                     type: "POST",
                     url: "<?= base_url().'get-ajax-name'; ?>",
-                    data: 'search_keyword='+$(this).val(),
+                    data: { search_keyword: $(this).val() },
                     success: function(data){
                         $("#suggesstion-box").show();
                         $("#suggesstion-box").html(data);

@@ -8,7 +8,7 @@
         <link rel="stylesheet" href="<?= base_url(); ?>assets/css/material-design-iconic-font.min.css">
         <link rel="stylesheet" href="<?= base_url(); ?>assets/css/style.css">
         <style>
-            @import url(http://fonts.googleapis.com/css?family=Roboto:500,100,300,700,400);
+            @import url(https://fonts.googleapis.com/css?family=Roboto:500,100,300,700,400);
             * {
                 margin: 0; padding: 0; font-family: roboto;
             }
@@ -20,9 +20,9 @@
     </head>
     <body>
         <div class="main">
-            <img src="http://miceideas.in/images/mi-logo.png" style=" background: rgba(255,255,255,0.8); width: 180px; position: fixed; bottom: 10px; right: 10px; padding: 10px; border-radius: 5px; box-shadow: 0px 0px 0px 5px rgba(255,255,255,0.2); ">
+            <img src="https://miceideas.in/images/mi-logo.png" style=" background: rgba(255,255,255,0.8); width: 180px; position: fixed; bottom: 10px; right: 10px; padding: 10px; border-radius: 5px; box-shadow: 0px 0px 0px 5px rgba(255,255,255,0.2); ">
             <div class="container">
-                <img src="http://cancerci.org/certificate-and-feedback/assets/images/header.png" class="img-responsive">
+                <img src="https://cancerci.org/certificate-and-feedback/assets/images/header.png" class="img-responsive">
                 <div class="feedback-form" id="feedback-form">
                     <h1>ACC & CCI 2020</h1>
                     <h3 style="margin-bottom: 0px">Poster Presentation Certificate</h3><hr>
@@ -31,7 +31,8 @@
                     <b style="color:rgb(0, 77, 99) ">For any query please contact:</b><br>
                     <b>Mr. Narayan Sharma</b><br><b>M.</b> +91 93777 24324<br> <b>E.</b> <a href="mailto:narayan@miceideas.in">narayan@miceideas.in</a>, <a href="mailto:contact@cancerci.org">contact@cancerci.org</a>
                 </div><br><br>
-                <img src="http://cancerci.org/certificate-and-feedback/assets/images/footer.png" alt="Page Header" class="img-responsive" style="top: 7px; position: relative; ">
+                <img src="https://cancerci.org/certificate-and-feedback/assets/images/footer.png" alt="Page Header" class="img-responsive" style="top: 7px; position: relative; ">
+                <?php $this->load->view('partials/compliance_footer'); ?>
             </div>
         </div>
         <style>

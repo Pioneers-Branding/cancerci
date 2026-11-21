@@ -34,30 +34,30 @@
                     </div>
                     <div class="col-md-4"></div>
                     <div class="col-md-4">
-                        <a href="http://cancerci.org/workshop-certificate/" class="button" target="_blank">Workshop Certificate</a>
+                        <a href="https://cancerci.org/workshop-certificate/" class="button" target="_blank">Workshop Certificate</a>
                     </div>
                     <div class="clearfix"></div>
                     <div class="col-md-4"></div>
                     <div class="col-md-4">
-                        <a href="http://cancerci.org/feedback-form/" class="button" target="_blank" style="background: #15809d">Feedback Form</a>
+                        <a href="https://cancerci.org/feedback-form/" class="button" target="_blank" style="background: #15809d">Feedback Form</a>
                     </div>
                     <div class="clearfix"></div>
                     <div class="col-md-2"></div>
                     <div class="col-md-4">
-                        <a href="http://cancerci.org/faculty-certificate/" class="button" target="_blank">Faculty Participation Certificate</a>
+                        <a href="https://cancerci.org/faculty-certificate/" class="button" target="_blank">Faculty Participation Certificate</a>
                     </div>
                     <div class="col-md-4">
-                        <a href="http://cancerci.org/delegate-certificate/" class="button" target="_blank">Delegate Participation Certificate</a>
+                        <a href="https://cancerci.org/delegate-certificate/" class="button" target="_blank">Delegate Participation Certificate</a>
                     </div>
                     <div class="clearfix"></div>
                     <div class="col-md-4"></div>
                     <div class="col-md-4">
-                        <a href="http://cancerci.org/poster-certificate/" class="button" target="_blank">Poster Presentation Certificate</a>
+                        <a href="https://cancerci.org/poster-certificate/" class="button" target="_blank">Poster Presentation Certificate</a>
                     </div>
                 </div>
                 <div class="row">
                     <div class="col-md-6 text-left"><br>
-                        <img src="http://cancerci.org/assets/img/pva-reddy.jpg" alt="" width="130" height="130">
+                        <img src="https://cancerci.org/assets/img/pva-reddy.jpg" alt="" width="130" height="130">
                         <p class="text-left" style="margin-top: 10px;">
                             <strong style="color:#f5821e;">Dr. P. Vijay Anand Reddy</strong>
                             <br>
@@ -68,7 +68,7 @@
                         </p>
                     </div>
                     <div class="col-md-6 desc"><br>
-                        <img src="http://cancerci.org/assets/img/T.Raja.jpg" alt="" width="130" height="130">
+                        <img src="https://cancerci.org/assets/img/T.Raja.jpg" alt="" width="130" height="130">
                         <p class="desc" style="margin-top: 10px;">
                             <strong style="color: #f5821e;">Dr. T. Raja</strong>
                             <br>
@@ -80,6 +80,23 @@
                         </p>
                     </div>
                 </div>
+            </div>
+            <!--=== Compliance Footer (DPDP Act 2023 / NMC) ===-->
+            <style>
+                .compliance-footer { background: #dee2e6; color: #333; font-size: 12px; line-height: 1.6; padding: 12px 15px 14px; margin: 14px 0; border-radius: 3px; }
+                .compliance-footer p { color: #333; font-size: 12px; font-weight: normal; margin: 0 0 6px; text-align: left; }
+                .compliance-footer ul { list-style: none; margin: 0 0 8px; padding: 0; }
+                .compliance-footer li { display: inline-block; margin: 0 14px 4px 0; }
+                .compliance-footer a { color: #1d5f69; font-size: 13px; font-weight: 500; text-decoration: underline; }
+            </style>
+            <div class="compliance-footer">
+                <ul>
+                    <li><a href="/privacy-policy.html" target="_blank">Privacy Policy</a></li>
+                    <li><a href="/terms-of-use.html" target="_blank">Terms of Use</a></li>
+                    <li><a href="/medical-disclaimer.html" target="_blank">Medical Disclaimer</a></li>
+                </ul>
+                <p><strong>Medical Disclaimer:</strong> The information on this website is for general awareness only and is not a substitute for professional medical advice, diagnosis, or treatment. Please consult a qualified doctor.</p>
+                <p><em><strong>AI-Generated Content Disclaimer:</strong></em> Certain images, illustrations, or textual content on this website may be generated or assisted by artificial intelligence (AI). Such content is intended for informational and illustrative purposes only. AI-generated content is not intended to misrepresent actual patients, medical professionals, clinical outcomes, or healthcare services.</p>
             </div>
             <div class="footer">
                 <div class="row">

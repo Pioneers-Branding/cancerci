@@ -7,9 +7,9 @@
         <title>Faculty Participation Certificate</title>
         <link rel="stylesheet" href="<?= base_url(); ?>assets/css/material-design-iconic-font.min.css">
         <link rel="stylesheet" href="<?= base_url(); ?>assets/css/style.css">
-        <link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
         <style>
-            @import url(http://fonts.googleapis.com/css?family=Roboto:500,100,300,700,400);
+            @import url(https://fonts.googleapis.com/css?family=Roboto:500,100,300,700,400);
             * {
                 margin: 0; padding: 0; font-family: roboto;
             }
@@ -24,9 +24,9 @@
     </head>
     <body>
         <div class="main">
-            <img src="http://miceideas.in/images/mi-logo.png" style=" background: rgba(255,255,255,0.8); width: 180px; position: fixed; bottom: 10px; right: 10px; padding: 10px; border-radius: 5px; box-shadow: 0px 0px 0px 5px rgba(255,255,255,0.2); ">
+            <img src="https://miceideas.in/images/mi-logo.png" style=" background: rgba(255,255,255,0.8); width: 180px; position: fixed; bottom: 10px; right: 10px; padding: 10px; border-radius: 5px; box-shadow: 0px 0px 0px 5px rgba(255,255,255,0.2); ">
             <div class="container">
-                <img src="http://cancerci.org/certificate-and-feedback/assets/images/header.png" class="img-responsive">
+                <img src="https://cancerci.org/certificate-and-feedback/assets/images/header.png" class="img-responsive">
                 <form method="POST" class="feedback-form" id="feedback-form" action="<?= base_url().'download'; ?>">
                     <h1>ACC & CCI 2020</h1>
                     <h3 style="margin-bottom: 0px">Faculty Participation Certificate</h3><hr>
@@ -35,19 +35,17 @@
                         <input type="text" name="acc_name" id="acc_name" autocomplete="off" required/>
                         <div id="suggesstion-box"></div>
                     </div>
-                    <div class="form-group-1">
-                        <label class="form-label">Your Mobile No. </label>
-                        <input type="text" name="acc_mobile_no" id="acc_mobile_no" />
-                    </div>
-                    <div class="form-group-1">
-                        <label class="form-label">Your Email ID </label>
-                        <input type="text" name="acc_email" id="acc_email"/>
-                    </div>
+                    <?php $this->load->view('partials/consent_block', array(
+                        'notice_text' => 'We use the name you enter only to find your conference record and generate your certificate. We do not store the details you enter on this page.',
+                        'consent_purpose' => 'find my conference record and generate my certificate',
+                        'consent_error' => !empty($consent_error),
+                    )); ?>
                     <div class="form-submit">
                         <input type="submit" name="submit" id="submit" class="submit" value="Download Your Certificate"/>
                     </div>
                 </form>
-                <img src="http://cancerci.org/certificate-and-feedback/assets/images/footer.png" alt="Page Header" class="img-responsive" style="top: 7px; position: relative; ">
+                <img src="https://cancerci.org/certificate-and-feedback/assets/images/footer.png" alt="Page Header" class="img-responsive" style="top: 7px; position: relative; ">
+                <?php $this->load->view('partials/compliance_footer'); ?>
             </div>
         </div>
         <style>
@@ -185,7 +183,7 @@
                     $.ajax({
                     type: "POST",
                     url: "<?= base_url().'get-ajax-name'; ?>",
-                    data: 'search_keyword='+$(this).val(),
+                    data: { search_keyword: $(this).val() },
                     success: function(data){
                         $("#suggesstion-box").show();
                         $("#suggesstion-box").html(data);

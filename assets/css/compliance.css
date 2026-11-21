@@ -1,0 +1,113 @@
+/* ==========================================================================
+   Compliance footer, consent notices and cookie banner
+   (DPDP Act 2023 / NMC). Colours match the existing footer palette.
+   ========================================================================== */
+
+.compliance-footer {
+	background: #dee2e6;
+	border-top: 1px solid #c4c9ce;
+	padding: 12px 0 14px;
+	color: #333;
+	font-size: 12px;
+	line-height: 1.6;
+}
+.compliance-footer p {
+	color: #333;
+	font-size: 12px;
+	margin: 0 0 6px;
+}
+.compliance-footer .compliance-links {
+	margin: 0 0 8px;
+	padding: 0;
+	list-style: none;
+}
+.compliance-footer .compliance-links li {
+	display: inline-block;
+	margin: 0 14px 4px 0;
+}
+.compliance-footer .compliance-links a {
+	color: #1d5f69;
+	font-weight: 500;
+	font-size: 13px;
+	text-decoration: underline;
+}
+.compliance-footer .compliance-links a:hover,
+.compliance-footer .compliance-links a:focus {
+	color: #0d3b42;
+}
+
+/* Form privacy notice + consent */
+.privacy-notice {
+	font-size: 12px;
+	line-height: 1.6;
+	color: #444;
+	background: #f4f6f8;
+	border-left: 3px solid #2E8997;
+	padding: 8px 10px;
+	margin: 10px 0;
+}
+.privacy-notice a { color: #1d5f69; text-decoration: underline; }
+.consent-check {
+	display: block;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #222;
+	font-weight: normal;
+	margin: 8px 0 12px;
+	cursor: pointer;
+}
+.consent-check input[type="checkbox"] {
+	display: inline-block !important;
+	width: auto !important;
+	height: auto !important;
+	float: none !important;
+	position: static !important;
+	margin: 0 6px 0 0 !important;
+	padding: 0 !important;
+	vertical-align: middle;
+}
+.consent-check a { color: #1d5f69; text-decoration: underline; }
+.consent-error {
+	display: none;
+	color: #b00020;
+	font-size: 13px;
+	margin: -6px 0 10px;
+}
+
+/* Cookie banner */
+#cookie-banner {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 10000;
+	background: #222;
+	color: #eee;
+	padding: 14px 0;
+	box-shadow: 0 -2px 8px rgba(0, 0, 0, .25);
+	font-size: 13px;
+	line-height: 1.6;
+}
+#cookie-banner .cookie-inner {
+	max-width: 1140px;
+	margin: 0 auto;
+	padding: 0 16px;
+}
+#cookie-banner p { color: #eee; margin: 0 0 10px; font-size: 13px; }
+#cookie-banner a { color: #fff; text-decoration: underline; }
+#cookie-banner button {
+	border: 0;
+	border-radius: 3px;
+	padding: 7px 18px;
+	margin: 0 8px 4px 0;
+	font-size: 13px;
+	cursor: pointer;
+}
+#cookie-banner .cookie-accept { background: #2E8997; color: #fff; }
+#cookie-banner .cookie-reject { background: #eee; color: #222; }
+
+/* Policy pages */
+.policy-page h2 { font-size: 22px; margin-top: 28px; }
+.policy-page h3 { font-size: 17px; margin-top: 20px; }
+.policy-page p, .policy-page li { font-size: 14px; line-height: 1.7; }
+.policy-page .placeholder { background: #fff3cd; padding: 0 3px; }
